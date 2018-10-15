@@ -7,8 +7,7 @@ Welcome to the Hamilton TCP (H-TCP) Wiki..!
 <br/>
  Week2:
 * Learning DCE.
-* trying to implement 3 node topology.
-
+* Trying to implement topology of 3 nodes.
 
 
 
