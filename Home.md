@@ -1,8 +1,8 @@
 Welcome to the Hamilton TCP (H-TCP) Wiki..!
 
- **Week1:**
-*  Learnt a little about DCE.
-*  Consulted TA regarding DCE installation issues.
+ <h3>Week1:</h3>
+*  Learnt a little about DCE.<br>
+*  Consulted TA regarding DCE installation issues.<br>
 *  Went through the research paper on H-TCP.
 <br>
  <h3>Week2:</h3>
