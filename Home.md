@@ -12,7 +12,8 @@
  * Studied examples DCE Simple UDP and DCE with iperf from the ns-3-dce-manual.<br>
  * Read about some DCE Helper Classes.<br>
 <h3>Week3:</h3>
- * Tried implementing three node topology
+ * Finished installing dce.
+ * Implemented 3 node topology using iperf application.
 
 
 
