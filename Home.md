@@ -13,9 +13,9 @@
 <h3>Week3:</h3>
  * Finished installing dce.<br>
  * Implemented 3 node topology using iperf application.<br>
+<h4>Week4:</h4>
  * Produced graphs for dumbbell-topology on dctcp.<br>
  * Attended the discussion on dce conducted by sir and got an idea how to proceed further.<br>
-
-
-
+<h4>Week5:</h4>
+* Produced Graphs for H-TCP on linux and ns3 stack<br>
 
