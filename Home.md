@@ -16,9 +16,12 @@
 <h3>Week4:</h3>
  * Produced graphs for dumbbell-topology on dctcp.<br>
  * Attended the discussion on dce conducted by sir and got an idea how to proceed further.<br>
+ * Produced Graphs for H-TCP on linux and ns-3 stack<br>
+
 <h3>Week5:</h3>
-* Produced Graphs for H-TCP on linux and ns-3 stack<br>
+
 * Made some changes like reducing and increasing bandwidths and compared the graphs obtained.<br>
+* Went through the paper again to check if initial parameters are correct according to ns-3 code<br>
 * Consulted Sir and made changes suggested by him accordingly.<br>
 
 
