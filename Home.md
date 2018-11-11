@@ -12,6 +12,7 @@
  * Finished installing dce.<br>
  * Implemented 3 node topology using iperf application.
  * Tried running dce-gfc-dumbbell.cc.
+ * Solved few issues(Pandas,Numpy) while producing cwnd graphs.
 # <h3>Week4:</h3>
   * Produced graphs for dumbbell-topology on dctcp.<br>
   * Attended the discussion on dce conducted by sir and got an idea how to proceed further.<br>
