@@ -23,5 +23,6 @@
 * Consulted Sir and made changes suggested by him accordingly.<br>
 * Disabled dsack,fack,rack in linux.<br>
 * Disabled sack in both linux and ns-3<br>
-
+# <h3>Final:</h3>
+* Tried different combinations of bandwidth and propogation delay between routers and nodes.
 
