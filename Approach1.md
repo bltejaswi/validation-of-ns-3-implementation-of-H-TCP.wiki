@@ -8,6 +8,7 @@
 * Delay between node D and router : 0.000025ms<br>
 * Delay between node E and router : 0.000005ms<br>
 * QueueSizeValue :666p<br>
+* PRR enabled.<br>
 <h3>Graphs Obtained :</h3>
 <b>CwndA</b>
 
