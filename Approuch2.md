@@ -9,7 +9,7 @@
 * Delay between node E and router : 0.000005ms<br>
 * QueueSizeValue :666p<br>
 * PRR is enabled.<br>
-* Disabled Fack,sack,rack in linux as they are not implemented in ns3.<br>
+* Disabled fack,dsack,rack in linux as they are not implemented in ns3.<br>
 <h3>Graphs Obtained :</h3>
 <b>CwndA</b>
 
