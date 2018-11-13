@@ -1,7 +1,7 @@
 
 <b>Parameters :</b>
-* Bandwidth between node and router : 250 Mbps<br>
-* Bandwidth between router and router : 250 Mbps<br>
+* Bandwidth between node and router : 200 Mbps<br>
+* Bandwidth between router and router : 200 Mbps<br>
 * Delay between two routers : 0.00075ms<br>
 * Delay between node A and router : 0.00025ms<br>
 * Delay between node B and router : 0.0001ms<br>
